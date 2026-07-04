@@ -14,9 +14,9 @@
     {
       "path": "data/public_mdvrp_inputs.zip",
       "zip_ok": true,
-      "file_count": 233,
-      "compressed_bytes": 9146951,
-      "uncompressed_bytes": 57311115,
+      "file_count": 232,
+      "compressed_bytes": 9146100,
+      "uncompressed_bytes": 57304752,
       "top_level_entries": [
         "public_mdvrp_inputs"
       ]
