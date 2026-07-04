@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the associated manuscript after publication."
+title: "SA-CVaR-RAF Public Data"
+authors:
+  - family-names: "Author"
+    given-names: "To be updated"
+type: dataset

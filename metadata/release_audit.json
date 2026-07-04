@@ -1,0 +1,65 @@
+{
+  "release_scope": "public MDVRP input data and synthetic SA-CVaR-RAF main-comparison input instances only",
+  "excluded": [
+    "operational real-case data",
+    "run-level computational results",
+    "objective/CVaR/runtime/gap result tables",
+    "routes",
+    "logs",
+    "ablation results",
+    "sensitivity results",
+    "paper drafts and manuscript files"
+  ],
+  "archives": [
+    {
+      "path": "data/public_mdvrp_inputs.zip",
+      "zip_ok": true,
+      "file_count": 233,
+      "compressed_bytes": 9146951,
+      "uncompressed_bytes": 57311115,
+      "top_level_entries": [
+        "public_mdvrp_inputs"
+      ]
+    },
+    {
+      "path": "data/synthetic_main_N100.zip",
+      "zip_ok": true,
+      "file_count": 8,
+      "compressed_bytes": 937180,
+      "uncompressed_bytes": 3551256,
+      "top_level_entries": [
+        "synthetic_main_N100"
+      ]
+    },
+    {
+      "path": "data/synthetic_main_N200.zip",
+      "zip_ok": true,
+      "file_count": 8,
+      "compressed_bytes": 3579497,
+      "uncompressed_bytes": 13642786,
+      "top_level_entries": [
+        "synthetic_main_N200"
+      ]
+    },
+    {
+      "path": "data/synthetic_main_N500.zip",
+      "zip_ok": true,
+      "file_count": 8,
+      "compressed_bytes": 21571843,
+      "uncompressed_bytes": 83197650,
+      "top_level_entries": [
+        "synthetic_main_N500"
+      ]
+    },
+    {
+      "path": "data/synthetic_main_N1000.zip",
+      "zip_ok": true,
+      "file_count": 8,
+      "compressed_bytes": 84105550,
+      "uncompressed_bytes": 321057784,
+      "top_level_entries": [
+        "synthetic_main_N1000"
+      ]
+    }
+  ]
+}
